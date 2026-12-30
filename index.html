@@ -1,341 +1,257 @@
+<!DOCTYPE html>
 <html lang="en-US" translate="no">
 
 <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="google" content="notranslate" />
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" />
-  <link rel="stylesheet" type="text/css" href="styles.css" />
+  <meta name="description" content="Demos and random projects by Damon Achey." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Open+Sans:wght@400;600&amp;display=swap" />
+  <link rel="stylesheet" href="styles.css" />
   <title>Achey.Net</title>
 </head>
 
 <body>
-  <section class="main-content">
-    <div class="container">
-      <h2>Demos <a href="https://Achey.Net/resume.html" style="float: right">Resume</a></h2>
-      <h3>Random projects I've been playing with.</h3>
+  <main>
+    <header>
+      <h1>Demos</h1>
+      <nav>
+        <a href="https://Achey.Net/resume.html">Resume</a>
+        <a href="https://github.com/damonachey" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/damonachey" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:Damon@Achey.Net">Email</a>
+      </nav>
+    </header>
+    <p class="tag">Random projects I've been playing with.</p>
 
-      <div class="feature-container">
-
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/vanilla_register_checkbook.png" />
-              </div>
-              <h4>Vanilla Register</h4>
-              <p>A plain checkbook register web app.</p>
-              <a href="https://github.com/TerseSquirrel/VanillaRegister" target="_blank">Github</a>
-              / <a href="https://tersesquirrel.com/VanillaRegister/" target="_blank">Demo</a>
-            </div>
-          </div>
+    <div class="grid">
+      <article class="tile">
+        <img src="images/game_hub.png" alt="" />
+        <h2>Game Hub</h2>
+        <p>37 browser games to play solo or online with friends.</p>
+        <div class="links">
+          <a href="https://tersesquirrel.com/GameHub/" target="_blank" rel="noopener noreferrer" aria-label="Game Hub Demo">Demo</a>
+          <a href="https://github.com/TerseSquirrel/GameHub" target="_blank" rel="noopener noreferrer" aria-label="Game Hub GitHub">GitHub</a>
         </div>
+      </article>
 
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/bluetti_android.png" />
-              </div>
-              <h4>Bluetti Android</h4>
-              <p>Android monitor for Bluetti power stations over Bluetooth.</p>
-              <a href="https://github.com/TerseSquirrel/bluetti-android" target="_blank">Github</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/vanilla_register_checkbook.png" alt="" />
+        <h2>Vanilla Register</h2>
+        <p>A plain checkbook register web app.</p>
+        <div class="links">
+          <a href="https://tersesquirrel.com/VanillaRegister/" target="_blank" rel="noopener noreferrer" aria-label="Vanilla Register Demo">Demo</a>
+          <a href="https://github.com/TerseSquirrel/VanillaRegister" target="_blank" rel="noopener noreferrer" aria-label="Vanilla Register GitHub">GitHub</a>
         </div>
+      </article>
 
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/gpu_conway_life.png" />
-              </div>
-              <h4>GPU Conway's Life</h4>
-              <p>Conway's Game of Life running entirely on the GPU with Rust and wgpu.</p>
-              <a href="https://github.com/damonachey/GpuConwayLife" target="_blank">Github</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/bluetti_android.png" alt="" />
+        <h2>Bluetti Android</h2>
+        <p>Android monitor for Bluetti power stations over Bluetooth.</p>
+        <div class="links">
+          <a href="https://github.com/TerseSquirrel/bluetti-android" target="_blank" rel="noopener noreferrer" aria-label="Bluetti Android GitHub">GitHub</a>
         </div>
+      </article>
 
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/hikvision_viewer.png" />
-              </div>
-              <h4>Hikvision Camera Viewer</h4>
-              <p>Local web app for live video and recordings from a Hikvision NVR.</p>
-              <a href="https://github.com/damonachey/hikvision-viewer" target="_blank">Github</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/gpu_conway_life.png" alt="" />
+        <h2>GPU Conway's Life</h2>
+        <p>Conway's Game of Life running entirely on the GPU with Rust and wgpu.</p>
+        <div class="links">
+          <a href="https://github.com/damonachey/GpuConwayLife" target="_blank" rel="noopener noreferrer" aria-label="GPU Conway's Life GitHub">GitHub</a>
         </div>
+      </article>
 
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/react_demo_climbing_log.png" />
-              </div>
-              <h4>React Demo Climbing Log</h4>
-              <p>Climbing log demo built with React.</p>
-              <a href="https://github.com/damonachey/ClimbingLog" target="_blank">Github</a>
-              / <a href="https://Achey.Net/ClimbingLog" target="_blank">Demo</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/hikvision_viewer.png" alt="" />
+        <h2>Hikvision Camera Viewer</h2>
+        <p>Local web app for live video and recordings from a Hikvision NVR.</p>
+        <div class="links">
+          <a href="https://github.com/damonachey/hikvision-viewer" target="_blank" rel="noopener noreferrer" aria-label="Hikvision Camera Viewer GitHub">GitHub</a>
         </div>
+      </article>
 
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/interval_timer.png" />
-              </div>
-              <h4>Interval Timer</h4>
-              <p>Great for workouts or Pomodoros</p>
-              <a href="https://github.com/damonachey/IntervalTimer" target="_blank">Github</a>
-              / <a href="https://Achey.Net/IntervalTimer" target="_blank">Demo</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/react_demo_climbing_log.png" alt="" />
+        <h2>React Demo Climbing Log</h2>
+        <p>Climbing log demo built with React.</p>
+        <div class="links">
+          <a href="https://Achey.Net/ClimbingLog" target="_blank" rel="noopener noreferrer" aria-label="React Demo Climbing Log Demo">Demo</a>
+          <a href="https://github.com/damonachey/ClimbingLog" target="_blank" rel="noopener noreferrer" aria-label="React Demo Climbing Log GitHub">GitHub</a>
         </div>
+      </article>
 
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/time_tracker.png" />
-              </div>
-              <h4>Time Tracker</h4>
-              <p>Track where you time goes during the day</p>
-              <a href="https://github.com/damonachey/TimeTracker" target="_blank">Github</a>
-              / <a href="https://Achey.Net/TimeTracker" target="_blank">Demo</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/interval_timer.png" alt="" />
+        <h2>Interval Timer</h2>
+        <p>Great for workouts or Pomodoros</p>
+        <div class="links">
+          <a href="https://Achey.Net/IntervalTimer" target="_blank" rel="noopener noreferrer" aria-label="Interval Timer Demo">Demo</a>
+          <a href="https://github.com/damonachey/IntervalTimer" target="_blank" rel="noopener noreferrer" aria-label="Interval Timer GitHub">GitHub</a>
         </div>
+      </article>
 
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/2d_side_scroller_demo.png" />
-              </div>
-              <h4>2d Side Scroller</h4>
-              <p>Proof of concept Mario style clone</p>
-              <a href="https://github.com/damonachey/2dSideScrollerDemo" target="_blank">Github</a>
-              / <a href="https://Achey.Net/2dSideScrollerDemo" target="_blank">Demo</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/time_tracker.png" alt="" />
+        <h2>Time Tracker</h2>
+        <p>Track where your time goes during the day</p>
+        <div class="links">
+          <a href="https://Achey.Net/TimeTracker" target="_blank" rel="noopener noreferrer" aria-label="Time Tracker Demo">Demo</a>
+          <a href="https://github.com/damonachey/TimeTracker" target="_blank" rel="noopener noreferrer" aria-label="Time Tracker GitHub">GitHub</a>
         </div>
+      </article>
 
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/2d_adventure_demo.png" />
-              </div>
-              <h4>2d Adventure Demo</h4>
-              <p>Proof of concept Zelda style clone</p>
-              <a href="https://github.com/damonachey/2dAdventureDemo" target="_blank">Github</a>
-              / <a href="https://Achey.Net/2dAdventureDemo" target="_blank">Demo</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/2d_side_scroller_demo.png" alt="" />
+        <h2>2d Side Scroller</h2>
+        <p>Proof of concept Mario style clone</p>
+        <div class="links">
+          <a href="https://Achey.Net/2dSideScrollerDemo" target="_blank" rel="noopener noreferrer" aria-label="2d Side Scroller Demo">Demo</a>
+          <a href="https://github.com/damonachey/2dSideScrollerDemo" target="_blank" rel="noopener noreferrer" aria-label="2d Side Scroller GitHub">GitHub</a>
         </div>
+      </article>
 
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/minlife.png" />
-              </div>
-              <h4>Minimal Conway's Game of life</h4>
-              <p>(In about 20 lines of code)</p>
-              <a href="https://github.com/damonachey/MinimalConwayLife/" target="_blank">Github</a>
-              / <a href="https://Achey.Net/MinimalConwayLife/" target="_blank">Demo</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/2d_adventure_demo.png" alt="" />
+        <h2>2d Adventure Demo</h2>
+        <p>Proof of concept Zelda style clone</p>
+        <div class="links">
+          <a href="https://Achey.Net/2dAdventureDemo" target="_blank" rel="noopener noreferrer" aria-label="2d Adventure Demo Demo">Demo</a>
+          <a href="https://github.com/damonachey/2dAdventureDemo" target="_blank" rel="noopener noreferrer" aria-label="2d Adventure Demo GitHub">GitHub</a>
         </div>
+      </article>
 
-
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/bookmark-green-fill.png" height=200 />
-              </div>
-              <h4>Achey Quick Bookmarker</h4>
-              <p>Chrome extension to replace my use of Pocket.</p>
-              <a href="https://github.com/damonachey/Achey-Quick-Bookmarker" target="_blank">Github</a>
-              /
-              <!--a href="https://chrome.google.com/webstore/detail/fastforward/bclfjoomnokgllmiiidbdfjakojplnbo" target="_blank"-->Chrome
-              Extension<!--/a-->
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/minlife.png" alt="" />
+        <h2>Minimal Conway's Game of life</h2>
+        <p>(In about 20 lines of code)</p>
+        <div class="links">
+          <a href="https://Achey.Net/MinimalConwayLife/" target="_blank" rel="noopener noreferrer" aria-label="Minimal Conway's Game of life Demo">Demo</a>
+          <a href="https://github.com/damonachey/MinimalConwayLife/" target="_blank" rel="noopener noreferrer" aria-label="Minimal Conway's Game of life GitHub">GitHub</a>
         </div>
+      </article>
 
-
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/ray_casting.png" />
-              </div>
-              <h4>Ray Casting</h4>
-              <p>Ray casting using plain javascript</p>
-              <a href="https://github.com/damonachey/RayCasting" target="_blank">Github</a>
-              / <a href="https://Achey.Net/RayCasting" target="_blank">Demo</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/bookmark-green-fill.png" alt="" class="logo" />
+        <h2>Achey Quick Bookmarker</h2>
+        <p>Chrome extension to replace my use of Pocket.</p>
+        <div class="links">
+          <a href="https://github.com/damonachey/Achey-Quick-Bookmarker" target="_blank" rel="noopener noreferrer" aria-label="Achey Quick Bookmarker GitHub">GitHub</a>
         </div>
+      </article>
 
-
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/system_monitor.png" />
-              </div>
-              <h4>System Monitor</h4>
-              <p>Monitor network and other system statistics</p>
-              <a href="https://github.com/damonachey/SystemMonitor" target="_blank">Github</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/ray_casting.png" alt="" />
+        <h2>Ray Casting</h2>
+        <p>Ray casting using plain javascript</p>
+        <div class="links">
+          <a href="https://Achey.Net/RayCasting" target="_blank" rel="noopener noreferrer" aria-label="Ray Casting Demo">Demo</a>
+          <a href="https://github.com/damonachey/RayCasting" target="_blank" rel="noopener noreferrer" aria-label="Ray Casting GitHub">GitHub</a>
         </div>
+      </article>
 
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/shapes_and_shading.png" />
-              </div>
-              <h4>Shapes and Shading</h4>
-              <p>3D graphics using plain javascript.</p>
-              <a href="https://github.com/damonachey/ShapesAndShading" target="_blank">Github</a>
-              / <a href="https://Achey.Net/ShapesAndShading" target="_blank">Demo</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/system_monitor.png" alt="" />
+        <h2>System Monitor</h2>
+        <p>Monitor network and other system statistics</p>
+        <div class="links">
+          <a href="https://github.com/damonachey/SystemMonitor" target="_blank" rel="noopener noreferrer" aria-label="System Monitor GitHub">GitHub</a>
         </div>
+      </article>
 
-
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/geodesics.png" />
-              </div>
-              <h4>Geodesics</h4>
-              <p>Lines step along the geodesics towards each other.</p>
-              <a href="https://github.com/damonachey/Geodesics" target="_blank">Github</a>
-              / <a href="https://Achey.Net/Geodesics" target="_blank">Demo</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/shapes_and_shading.png" alt="" />
+        <h2>Shapes and Shading</h2>
+        <p>3D graphics using plain javascript.</p>
+        <div class="links">
+          <a href="https://Achey.Net/ShapesAndShading" target="_blank" rel="noopener noreferrer" aria-label="Shapes and Shading Demo">Demo</a>
+          <a href="https://github.com/damonachey/ShapesAndShading" target="_blank" rel="noopener noreferrer" aria-label="Shapes and Shading GitHub">GitHub</a>
         </div>
+      </article>
 
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/paint_demo.png" />
-              </div>
-              <h4>Paint Demo</h4>
-              <p>Simple browser grid paint demo.</p>
-              <a href="https://github.com/damonachey/PaintDemo" target="_blank">Github</a>
-              / <a href="https://Achey.Net/PaintDemo" target="_blank">Demo</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/geodesics.png" alt="" />
+        <h2>Geodesics</h2>
+        <p>Lines step along the geodesics towards each other.</p>
+        <div class="links">
+          <a href="https://Achey.Net/Geodesics" target="_blank" rel="noopener noreferrer" aria-label="Geodesics Demo">Demo</a>
+          <a href="https://github.com/damonachey/Geodesics" target="_blank" rel="noopener noreferrer" aria-label="Geodesics GitHub">GitHub</a>
         </div>
+      </article>
 
-
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/agar_io_demo.png" />
-              </div>
-              <h4>Agar IO Demo</h4>
-              <p>Simplified reproduction of this classic game.</p>
-              <a href="https://github.com/damonachey/AgarIODemo" target="_blank">Github</a>
-              / <a href="https://Achey.Net/AgarIODemo" target="_blank">Demo</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/paint_demo.png" alt="" />
+        <h2>Paint Demo</h2>
+        <p>Simple browser grid paint demo.</p>
+        <div class="links">
+          <a href="https://Achey.Net/PaintDemo" target="_blank" rel="noopener noreferrer" aria-label="Paint Demo Demo">Demo</a>
+          <a href="https://github.com/damonachey/PaintDemo" target="_blank" rel="noopener noreferrer" aria-label="Paint Demo GitHub">GitHub</a>
         </div>
+      </article>
 
-
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/logo-js.png" />
-              </div>
-              <h4>Cyl Universe</h4>
-              <p>These little dot creatures have a mind of their own.</p>
-              <a href="https://github.com/damonachey/CylUniverse" target="_blank">Github</a>
-              / <a href="https://Achey.Net/CylUniverse" target="_blank">Demo</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/agar_io_demo.png" alt="" />
+        <h2>Agar IO Demo</h2>
+        <p>Simplified reproduction of this classic game.</p>
+        <div class="links">
+          <a href="https://Achey.Net/AgarIODemo" target="_blank" rel="noopener noreferrer" aria-label="Agar IO Demo Demo">Demo</a>
+          <a href="https://github.com/damonachey/AgarIODemo" target="_blank" rel="noopener noreferrer" aria-label="Agar IO Demo GitHub">GitHub</a>
         </div>
+      </article>
 
-
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/lightweight_charts_demo.png" />
-              </div>
-              <h4>Lightweight Charts Demo</h4>
-              <p>Sample using the Lightweight Charts library and randomly generated data.</p>
-              <a href="https://github.com/damonachey/LightweightChartsDemo" target="_blank">Github</a>
-              / <a href="https://Achey.Net/LightweightChartsDemo" target="_blank">Demo</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/logo-js.png" alt="" class="logo" />
+        <h2>Cyl Universe</h2>
+        <p>These little dot creatures have a mind of their own.</p>
+        <div class="links">
+          <a href="https://Achey.Net/CylUniverse" target="_blank" rel="noopener noreferrer" aria-label="Cyl Universe Demo">Demo</a>
+          <a href="https://github.com/damonachey/CylUniverse" target="_blank" rel="noopener noreferrer" aria-label="Cyl Universe GitHub">GitHub</a>
         </div>
+      </article>
 
-
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/logo-projecteuler.png" />
-              </div>
-              <h4>Project Euler Toolbox</h4>
-              <p>
-                Large collection of my personal C# libraries I use for solving
-                <a href="https://ProjectEuler.net" target="_blank">Project Euler</a> problems.
-              </p>
-              <a href="https://github.com/damonachey/ProjectEuler.Toolbox" target="_blank">Github</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/lightweight_charts_demo.png" alt="" />
+        <h2>Lightweight Charts Demo</h2>
+        <p>Sample using the Lightweight Charts library and randomly generated data.</p>
+        <div class="links">
+          <a href="https://Achey.Net/LightweightChartsDemo" target="_blank" rel="noopener noreferrer" aria-label="Lightweight Charts Demo Demo">Demo</a>
+          <a href="https://github.com/damonachey/LightweightChartsDemo" target="_blank" rel="noopener noreferrer" aria-label="Lightweight Charts Demo GitHub">GitHub</a>
         </div>
+      </article>
 
-
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/logo-csharp.png" />
-              </div>
-              <h4>.Net</h4>
-              <p></p>
-              <a href="https://github.com/damonachey/.Net" target="_blank">Github</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/logo-projecteuler.png" alt="" class="logo" />
+        <h2>Project Euler Toolbox</h2>
+        <p>Large collection of my personal C# libraries I use for solving <a href="https://ProjectEuler.net" target="_blank" rel="noopener noreferrer">Project Euler</a> problems.</p>
+        <div class="links">
+          <a href="https://github.com/damonachey/ProjectEuler.Toolbox" target="_blank" rel="noopener noreferrer" aria-label="Project Euler Toolbox GitHub">GitHub</a>
         </div>
+      </article>
 
-
-        <div class="feature-box">
-          <div class="ct-featureBox">
-            <div class="inner">
-              <div class="image">
-                <image src="images/logo-chrome.png" />
-              </div>
-              <h4>Fast Forward</h4>
-              <p>Chrome extension to emulate the old Opera "fast forward" functionality.</p>
-              <a href="https://github.com/damonachey/FastForward" target="_blank">Github</a>
-              / <a href="https://chrome.google.com/webstore/detail/fastforward/bclfjoomnokgllmiiidbdfjakojplnbo"
-                target="_blank">Chrome Extension</a>
-            </div>
-          </div>
+      <article class="tile">
+        <img src="images/logo-csharp.png" alt="" class="logo" />
+        <h2>.Net</h2>
+        <p>.Net scratch space.</p>
+        <div class="links">
+          <a href="https://github.com/damonachey/.Net" target="_blank" rel="noopener noreferrer" aria-label=".Net GitHub">GitHub</a>
         </div>
-      </div>
+      </article>
+
+      <article class="tile">
+        <img src="images/logo-chrome.png" alt="" class="logo" />
+        <h2>Fast Forward</h2>
+        <p>Chrome extension to emulate the old Opera "fast forward" functionality.</p>
+        <div class="links">
+          <a href="https://chrome.google.com/webstore/detail/fastforward/bclfjoomnokgllmiiidbdfjakojplnbo" target="_blank" rel="noopener noreferrer" aria-label="Fast Forward Chrome Extension">Chrome Extension</a>
+          <a href="https://github.com/damonachey/FastForward" target="_blank" rel="noopener noreferrer" aria-label="Fast Forward GitHub">GitHub</a>
+        </div>
+      </article>
     </div>
-  </section>
+  </main>
 </body>
 
 </html>

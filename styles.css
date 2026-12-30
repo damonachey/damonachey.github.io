@@ -1,133 +1,110 @@
-/* Source:
-   https://www.solodev.com/blog/web-design/adding-feature-tiles-to-your-website-with-font-awesome.stml
-*/
+:root {
+  --ink: #22303f;
+  --tile: #b0c4de;
+  --accent: #1f4f86;
+}
 
-/* Flexbox container for feature boxes */
-.feature-container {
+* {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+body {
+  font: 16px/1.5 "Open Sans", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: #fff;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+main {
+  max-width: 1170px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+header {
   display: flex;
   flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 24px;
+}
+
+h1 {
+  font: 400 56px/1 "Bebas Neue", Impact, sans-serif;
+}
+
+nav,
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+}
+
+nav a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.tag {
+  font-size: 21px;
+  margin: 6px 0 26px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
   gap: 20px;
 }
 
-.feature-box {
-  flex: 0 0 calc(33.333% - 14px); /* 3 wide on large - fixed size */
+.tile {
   display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background: var(--tile);
+  text-align: center;
 }
 
-@media (max-width: 991px) {
-  .feature-box {
-    flex: 0 0 calc(50% - 10px); /* 2 wide on medium - fixed size */
-  }
+/* No background here, so the tile color shows around images of any shape. */
+.tile img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
 }
 
-@media (max-width: 767px) {
-  .feature-box {
-    flex: 0 0 100%; /* 1 wide on small */
-  }
+.tile img.logo {
+  padding: 30px;
 }
 
-.ct-featureBox h4 {
-  padding: 10px 0 5px;
-  color: #252525;
-  font-size: 2.2rem;
+.tile h2 {
+  margin-top: 14px;
+  font-size: 20px;
   font-weight: 600;
+  text-wrap: balance;
 }
-.ct-featureBox p {
-  margin-bottom: 0;
-}
-.main-content {
-  padding: 40px 0;
-  background-image: url('');
-  background-color: transparent;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  overflow: hidden;
-  min-height: 600px;
-}
-.main-content h2,
-.main-content h3 {
-  color: #000;
-  font-size: 5.5rem;
-  text-align: left;
-}
-.main-content h2 {
-  font-family: 'Bebas Neue';
-  text-transform: uppercase;
-  margin-bottom: 0;
-}
-.main-content h3 {
-  font-weight: 300;
-  padding-bottom: 40px;
-  margin-top: 0;
-}
-.main-content .container h3 {
-  padding: 0;
-}
-.main-content h3,
-.fa {
-  font-size: 3rem;
-}
-.ct-featureBox {
-  width: 100%;
-  background: #b0c4de;
-  padding: 40px 55px;
-  margin: 15px 0;
-  min-height: 450px;
-  display: table;
-  text-align: center;
-  color: inherit;
-  -webkit-transition: background-color, 0.25s, ease-in-out;
-  transition: background-color, 0.25s, ease-in-out;
-}
-.ct-featureBox .inner {
-  display: table-cell;
-  width: 100%;
-  vertical-align: middle;
-}
-.ct-featureBox .image {
-  text-align: center;
-}
-.ct-featureBox .image img {
-  display: inline-block;
-}
-img,
-figure {
-  max-width: 100%;
-}
-@media screen and (max-width: 991px) {
-  .ct-featureBox {
-    padding: 20px 55px;
-  }
-}
-@media screen and (max-width: 767px) {
-  .main-content {
-    padding-right: 80px;
-    padding-left: 80px;
-  }
-  .ct-featureBox {
-    width: 100%;
-    min-height: 200px;
-  }
-}
-@media screen and (max-width: 600px) {
-  .main-content {
-    padding-right: 40px;
-    padding-left: 40px;
-  }
-}
-@media screen and (max-width: 480px) {
-  .main-content {
-    padding-right: 15px;
-    padding-left: 15px;
-  }
-}
-@media print {
-  .no-print {
-    display: none;
-  }
-  a[href^="mailto:"]:after,
-  a[href^="tel:"]:after {
-    content: "" !important;
-  }
+
+.links {
+  justify-content: center;
+  margin-top: auto;
+  padding-top: 10px;
+  font-weight: 600;
 }
