@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en-US" translate="no">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="google" content="notranslate" />
+    <meta name="description"
+        content="Resume of Damon Achey, Agentic Software Engineer with 25+ years of experience across operating systems, distributed systems, cloud infrastructure, and AI-native development." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,400;100,600;115,800&amp;display=swap" />
+    <title>Damon Achey, Agentic Software Engineer</title>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Damon Achey",
+        "jobTitle": "Agentic Software Engineer",
+        "email": "Damon@Achey.Net",
+        "telephone": "+1-425-761-2313",
+        "url": "https://Achey.Net/resume3.html",
+        "sameAs": [
+            "https://www.linkedin.com/in/damonachey",
+            "https://github.com/damonachey"
+        ],
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Colorado Springs",
+            "addressRegion": "CO",
+            "addressCountry": "US"
+        },
+        "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Lehigh University"
+        },
+        "knowsAbout": [
+            "AI-Native Software Development",
+            "Agentic Workflows",
+            "Test Automation",
+            "Distributed Systems",
+            "Cloud Infrastructure",
+            "API and Service Integration",
+            "CI/CD"
+        ]
+    }
+    </script>
+    <style>
+        * {
+          box-sizing: border-box;
+        }
+        body {
+          margin: 0;
+          background: var(--bg);
+          color: var(--ink);
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        h1, h2, h3, p, ul, dl, dd {
+          margin: 0;
+        }
+        h1, h2, h3 {
+          text-wrap: balance;
+        }
+        a:focus-visible {
+          outline: 2px solid var(--accent);
+          outline-offset: 2px;
+        }
+        .when {
+          font-variant-numeric: tabular-nums;
+        }
+        h3, .role {
+          break-after: avoid;
+        }
+        li {
+          break-inside: avoid;
+        }
+        @page {
+          margin: .55in;
+        }
+        :root {
+          --bg: #f3f5f7;
+          --ink: #1a2027;
+          --mute: #56626e;
+          --panel: #fff;
+          --line: #d3dae0;
+          --accent: #b83e08;
+        }
+        @media(prefers-color-scheme:dark) {
+          :root {
+            --bg: #14181d;
+            --ink: #e6eaee;
+            --mute: #9aa7b4;
+            --panel: #1e242b;
+            --line: #333d47;
+            --accent: #ff8a4c;
+            color-scheme: dark;
+          }
+        }
+        body {
+          font: 16px/1.5 Archivo,Segoe UI,sans-serif;
+        }
+        main {
+          max-width: 1040px;
+          margin: auto;
+          padding: 56px 24px;
+        }
+        a {
+          color: var(--accent);
+          text-decoration: none;
+        }
+        a:hover {
+          text-decoration: underline;
+        }
+        h1 {
+          font-size: 60px;
+          line-height: 1;
+          font-weight: 800;
+          font-stretch: 115%;
+        }
+        .title {
+          font-size: 23px;
+          font-weight: 600;
+          color: var(--accent);
+          margin-top: 10px;
+        }
+        .contact {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 4px 20px;
+          margin-top: 14px;
+        }
+        .lead {
+          font-size: 21px;
+          line-height: 1.45;
+          max-width: 64ch;
+          margin-top: 26px;
+        }
+        h2 {
+          font-size: 27px;
+          font-weight: 800;
+          font-stretch: 115%;
+          margin: 44px 0 16px;
+        }
+        .cards {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 18px;
+        }
+        .card {
+          background: var(--panel);
+          border: 1px solid var(--line);
+          color: var(--ink);
+          display: flex;
+          flex-direction: column;
+          break-inside: avoid;
+        }
+        .card:hover {
+          border-color: var(--accent);
+          text-decoration: none;
+        }
+        .card img {
+          width: 100%;
+          height: 210px;
+          object-fit: cover;
+          object-position: top;
+          border-bottom: 1px solid var(--line);
+        }
+        .card div {
+          padding: 16px 18px;
+        }
+        h3 {
+          font-size: 18px;
+          font-weight: 600;
+          line-height: 1.35;
+        }
+        .fact {
+          color: var(--accent);
+          font-weight: 600;
+        }
+        .job {
+          display: grid;
+          grid-template-columns: 120px 1fr;
+          gap: 20px;
+          border-top: 1px solid var(--line);
+          padding: 16px 0;
+        }
+        .when {
+          font-weight: 600;
+        }
+        .role {
+          color: var(--mute);
+        }
+        ul {
+          padding-left: 18px;
+          margin-top: 6px;
+        }
+        li+li {
+          margin-top: 3px;
+        }
+        dl {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 16px 28px;
+        }
+        dt {
+          font-weight: 600;
+        }
+        dd {
+          color: var(--mute);
+        }
+        @media(max-width:640px) {
+          .cards, dl, .job {
+            grid-template-columns: 1fr;
+          }
+          .job {
+            gap: 2px;
+          }
+          h1 {
+            font-size: 42px;
+          }
+          main {
+            padding: 32px 18px;
+          }
+        }
+        @media print {
+          :root {
+            --bg: #fff;
+            --ink: #1a2027;
+            --mute: #56626e;
+            --panel: #fff;
+            --line: #d3dae0;
+            --accent: #b83e08;
+          }
+          body {
+            font-size: 10pt;
+          }
+          main {
+            padding: 0;
+            max-width: none;
+          }
+          h1 {
+            font-size: 30pt;
+          }
+          .lead {
+            font-size: 12pt;
+            margin-top: 14px;
+          }
+          .card img {
+            display: none;
+          }
+          .card div {
+            padding: 8px 10px;
+          }
+          .cards {
+            gap: 8px;
+          }
+          h2 {
+            font-size: 15pt;
+            margin: 18px 0 8px;
+          }
+          .job {
+            padding: 8px 0;
+          }
+        }
+        .card img.low {
+          object-position: bottom;
+        }
+        @media print {
+          .lead {
+            max-width: none;
+          }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+    <header>
+        <h1>Damon Achey</h1>
+        <p class="title">Agentic Software Engineer</p>
+        <div class="contact">
+            <a href="mailto:Damon@Achey.Net?subject=So I saw your resume...">Damon@Achey.Net</a>
+            <a href="tel:4257612313">425-761-2313</a>
+            <span>Colorado Springs, CO</span>
+            <a href="https://www.linkedin.com/in/damonachey" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/damonachey" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://Achey.Net">Achey.Net</a>
+        </div>
+    </header>
+    <p class="lead">I build software with AI agents, and I've never had more fun doing it. I bring 25+ years of shipping production systems, from OS kernels to distributed cloud services, so I know what good looks like and how to prove it works. Agents handle most of the typing now. I handle what to build, how it fits together and whether it's right. Looking for a small, ambitious team that thinks the best software hasn't been written yet.</p>
+    <h2>Built with AI agents, 2026</h2>
+    <div class="cards">
+        <a class="card" href="https://tersesquirrel.com/GameHub/" target="_blank" rel="noopener noreferrer">
+            <img src="images/game_hub.png" alt="Screenshot of Game Hub" />
+            <div>
+                <h3>Game Hub</h3>
+                <p class="fact">37 games in two days</p>
+                <p>Browser games with online multiplayer on Cloudflare Workers.</p>
+            </div>
+        </a>
+        <a class="card" href="https://github.com/damonachey/GpuConwayLife" target="_blank" rel="noopener noreferrer">
+            <img class="low" src="images/gpu_conway_life.png" alt="Screenshot of GPU Game of Life" />
+            <div>
+                <h3>GPU Game of Life</h3>
+                <p class="fact">1.4 trillion cell updates per second</p>
+                <p>Rust and wgpu on an RTX 3070, up from 22 billion in the first version.</p>
+            </div>
+        </a>
+        <a class="card" href="https://github.com/TerseSquirrel/bluetti-android" target="_blank" rel="noopener noreferrer">
+            <img src="images/bluetti_android.png" alt="Screenshot of Bluetti monitors" />
+            <div>
+                <h3>Bluetti monitors</h3>
+                <p class="fact">Desktop and Android in under a week</p>
+                <p>Python, Qt and Kotlin, with encrypted device support, automated tests and CI builds.</p>
+            </div>
+        </a>
+        <a class="card" href="https://tersesquirrel.com/VanillaRegister/" target="_blank" rel="noopener noreferrer">
+            <img src="images/vanilla_register_checkbook.png" alt="Screenshot of Vanilla Register" />
+            <div>
+                <h3>Vanilla Register</h3>
+                <p class="fact">No framework, build step or server</p>
+                <p>A checkbook register web app in plain HTML, CSS and JavaScript.</p>
+            </div>
+        </a>
+    </div>
+    <h2>Experience</h2>
+    <article class="job">
+        <div class="when">2023&ndash;2025</div>
+        <div class="what">
+            <h3><a href="https://www.echo.com/" target="_blank" rel="noopener noreferrer">Echo Global Logistics</a></h3>
+            <p class="role">Senior Software Engineer</p>
+            <ul>
+                <li>Designed and implemented integrations between existing invoicing and accounting systems and Workday, ensuring seamless synchronization of financial data across both platforms.</li>
+                <li>Mentored an intern from day one to shipping in the live product within two months.</li>
+            </ul>
+        </div>
+    </article>
+    <article class="job">
+        <div class="when">2014&ndash;2023</div>
+        <div class="what">
+            <h3><a href="http://www.progressive.com/" target="_blank">Progressive Insurance</a></h3>
+            <p class="role">IT Applications Programmer Senior &middot; Enterprise Resource Organization</p>
+            <ul>
+                <li>Built the component versioning and CI/CD system used to integrate shared components into multiple enterprise platforms.</li>
+                <li>Worked on large scale enterprise project team (~200 people) to overhaul the entire customer portal experience, with my agile team focusing primarily on the payment and billing management site components across the full web and service stack.</li>
+                <li>Integration of large scale master data management (MDM) / customer relationship management (CRM) package into existing legacy infrastructure.</li>
+                <li>Participated in hiring interview process for new hires, leading technical interviews and whiteboard coding exercises.</li>
+            </ul>
+        </div>
+    </article>
+    <article class="job">
+        <div class="when">2013&ndash;2014</div>
+        <div class="what">
+            <h3><a href="http://www.progressive.com/" target="_blank">Progressive Insurance (Precision Management)</a></h3>
+            <p class="role">IT Applications Programmer Senior/Vendor &middot; Enterprise Resource Organization</p>
+            <ul>
+                <li>Developed WCF/SOAP services for requesting, caching, and processing driver motor vehicle records resulting in significant savings on one of the single largest new customer acquisition costs.</li>
+                <li>Maintained and updated large legacy code base for multiple applications dealing with management of data external to the company.</li>
+                <li>Participated in all phases of software development life cycle.</li>
+            </ul>
+        </div>
+    </article>
+    <article class="job">
+        <div class="when">2012&ndash;2013</div>
+        <div class="what">
+            <h3><a href="http://sig.com/" target="_blank">Susquehanna International Group</a></h3>
+            <p class="role">Software Developer &middot; Books and Records</p>
+            <ul>
+                <li>Contributed to the design of next generation high throughput, low latency, distributed messaging system for high frequency trade reporting.</li>
+                <li>Worked with trading systems and compliance teams to ensure proper reporting while supporting concurrent legacy and future systems.</li>
+                <li>Provided tools and support for live systems monitoring.</li>
+            </ul>
+        </div>
+    </article>
+    <article class="job">
+        <div class="when">2009&ndash;2011</div>
+        <div class="what">
+            <h3><a href="http://microsoft.com" target="_blank">Microsoft Corporation (SmarTek21)</a></h3>
+            <p class="role">Software Design Engineer/Vendor &middot; Bing Commerce Platform</p>
+            <ul>
+                <li>Designed and built tests with Microsoft Research to improve a machine learning toolset.</li>
+                <li>Designed and implemented process management framework to control crowdsourced product quality assurance.</li>
+                <li>Worked in an Agile environment employing test driven design principles throughout the project lifecycle.</li>
+                <li>Managed relations with external workers and offshore teams for rapid improvement and problem resolution.</li>
+                <li>Developed an instant search engine for internal business rules data allowing continuous synchronization between US, and overseas teams.</li>
+                <li>Designed a componentized job service engine and web interface for reporting and statistical analysis of internal processes.</li>
+            </ul>
+        </div>
+    </article>
+    <article class="job">
+        <div class="when">2002&ndash;2008</div>
+        <div class="what">
+            <h3><a href="http://microsoft.com" target="_blank">Microsoft Corporation</a></h3>
+            <p class="role">Software Design Engineer &middot; Windows Mobile Division</p>
+            <ul>
+                <li>Built a distributed system that automatically validated code changes across a large array of hardware platforms, improving stability of the entire code base and reducing development blockage by an order of magnitude.</li>
+                <li>Led internal product development, planning, and scheduling for five person team ensuring product completeness and schedule targets were achieved.</li>
+                <li>Gave presentations at company wide seminars on best development practices.</li>
+                <li>Hardware integration developer in charge of maintaining and porting new development platforms. Direct work with external hardware partners to resolve design issues.</li>
+                <li>Implemented dynamic OS upgrade support for Windows Mobile. Including the execute in place from ROM and update on demand from devices in the field.</li>
+                <li>Maintained binary image update utility across kernel driver model migration.</li>
+            </ul>
+        </div>
+    </article>
+    <article class="job">
+        <div class="when">2000&ndash;2002</div>
+        <div class="what">
+            <h3><a href="http://microsoft.com" target="_blank">Microsoft Corporation</a></h3>
+            <p class="role">Software Design Engineer/Test &middot; Windows Mobile Division</p>
+            <ul>
+                <li>Redesigned Windows CE binary image building tool set. Gained in-depth knowledge of several Windows CE core areas including: compression, executable (PE) file formats, ROM formatting, and kernel driver handling.</li>
+                <li>Designed test automation for image update processes</li>
+                <li>Implemented web portal and device side logging to track internal stress testing results.</li>
+            </ul>
+        </div>
+    </article>
+    <article class="job">
+        <div class="when">1999&ndash;2000</div>
+        <div class="what">
+            <h3><a href="http://microsoft.com" target="_blank">Microsoft Corporation</a></h3>
+            <p class="role">Software Design Engineer/Test &middot; Desktop Operating Systems, Windows ME</p>
+            <ul>
+                <li>Implemented 1394 debugging support for legacy free versions of Windows ME.</li>
+                <li>Developed tests for PCI, CardBus, and PCMCIA.</li>
+            </ul>
+        </div>
+    </article>
+    <!-- aged off
+
+    **<a href="http://www.travimp.com/" target="_blank">Travel Impressions</a>**
+    Wholesale tour operator 1997-1999
+    *Programmer Analyst*
+
+    - Design and implementation of multi-process, multi-threading server application for airline reservation processing and itinerary management.
+    - Transitioned legacy reservation software to Unix based C/C++ environment.
+
+    -->
+    <h2>Skills</h2>
+    <dl>
+        <div>
+            <dt>AI-Native Development</dt>
+            <dd>Claude Code, OpenCode, GitHub Copilot, agentic workflows, shared agent instructions (AGENTS.md), automated testing of agent output</dd>
+        </div>
+        <div>
+            <dt>Core Competencies</dt>
+            <dd>Distributed systems, API/service integration, CI/CD, cloud infrastructure, test-driven development, Agile/Scrum</dd>
+        </div>
+        <div>
+            <dt>Cloud &amp; Infrastructure</dt>
+            <dd>AWS, Cloudflare Workers, Docker, Kubernetes, Terraform, Linux, Git</dd>
+        </div>
+        <div>
+            <dt>Languages &amp; Frameworks</dt>
+            <dd>C#, Python, JavaScript, TypeScript, Rust, Kotlin, SQL, React, .NET</dd>
+        </div>
+    </dl>
+    <h2>Education</h2>
+    <h3><a href="https://lehigh.edu/" target="_blank" rel="noopener noreferrer">Lehigh University</a></h3>
+    <p class="role">BS Computer Engineering</p>
+    </main>
+</body>
+
+</html>
